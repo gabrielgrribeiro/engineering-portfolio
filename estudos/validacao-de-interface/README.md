@@ -1,15 +1,12 @@
-<sub>[Engineering portfolio](../README.md) › Estudo 01 de 05</sub>
+<sub>[← Portfólio](../../README.md)</sub>
 
-# Validação visual de uma refatoração de interface em um preview isolado
+# Validação de interface em um ambiente isolado
 
-| **Autor** | Gabriel Rodrigues Ribeiro |
-|:---|:---|
-| **Contexto** | Aplicação web interna de gestão de amostras de laboratório |
-| **Stack** | `Python` `Django` `HTMX` · testes de navegador em `Playwright` |
-| **Período** | Novembro de 2026 |
-| **PDF** | [isolated-ui-validation.pdf](isolated-ui-validation.pdf) · 2 páginas |
+Gabriel Rodrigues Ribeiro · Novembro de 2026<br>
+Python, Django, HTMX e Playwright<br>
+[Versão em PDF](validacao-de-interface.pdf) · 2 páginas
 
-Em novembro de 2026, abri um pull request que refatora a camada de apresentação de uma aplicação interna: um único shell, tokens visuais compartilhados e o mesmo padrão de tela para solicitação, operação, recebimento, movimentação e retenção. Uma mudança desse alcance costuma quebrar coisas que os testes unitários não percebem, como uma tabela que transborda no celular, um erro de validação que aparece como lista vazia ou um foco de teclado escondido atrás do cabeçalho.
+Em novembro de 2026, abri um pull request que refatora a camada de apresentação de uma aplicação interna de gestão de amostras: um único shell, tokens visuais compartilhados e o mesmo padrão de tela para solicitação, operação, recebimento, movimentação e retenção. Uma mudança desse alcance costuma quebrar coisas que os testes unitários não percebem, como uma tabela que transborda no celular, um erro de validação que aparece como lista vazia ou um foco de teclado escondido atrás do cabeçalho.
 
 O objetivo era comparar a versão anterior com a nova de forma reproduzível, sem depender de um ambiente compartilhado e sem utilizar dados reais.
 
@@ -18,7 +15,7 @@ O objetivo era comparar a versão anterior com a nova de forma reproduzível, se
 O pull request incluiu um harness local que renderiza os templates de cada checkout com fixtures fictícias. Uma asserção na inicialização exige o banco *dummy* do Django, as integrações apontam para um domínio `.invalid` e qualquer método diferente de GET ou HEAD é rejeitado antes de chegar à view. O navegador de teste usava um perfil temporário, sem service workers, e o roteamento só deixava passar as duas origens locais. Dentro desses limites, um teste malfeito produz uma captura errada, não um registro gravado.
 
 <p align="center">
-  <img src="assets/preview-isolation.svg" alt="Diagrama: dentro de um ambiente loopback isolado, o Playwright, com perfil temporário, acessa a versão anterior (commit fixado, origem A) e a versão candidata (commit fixado, origem B). As duas usam dados fictícios: banco dummy, integrações .invalid e escrita respondida com 405. Qualquer outra origem é bloqueada pelo roteamento.">
+  <img width="520" src="diagramas/ambiente-isolado.svg" alt="Diagrama: dentro de um ambiente loopback isolado, o Playwright, com perfil temporário, acessa a versão anterior (commit fixado, origem A) e a versão candidata (commit fixado, origem B). As duas usam dados fictícios: banco dummy, integrações .invalid e escrita respondida com 405. Qualquer outra origem é bloqueada pelo roteamento.">
   <br>
   <sub><i>Isolamento do preview. Diagrama reconstruído; não representa a arquitetura da aplicação.</i></sub>
 </p>
@@ -36,7 +33,7 @@ No modo de alto contraste do sistema operacional (`forced-colors: active`), o na
 O mesmo comportamento aparecia na versão anterior. Não era regressão da refatoração: era um defeito antigo, que só foi notado porque o roteiro passou a cobrir esse modo.
 
 <p align="center">
-  <img src="assets/forced-colors-before-after.svg" alt="Ilustração: o problema já estava presente na versão anterior, a candidata tinha o mesmo comportamento e a correção o resolveu. Antes: a marca branca some sobre o fundo do sistema e o item ativo fica sem destaque. Depois: fundo escuro só atrás da imagem e item ativo sublinhado; o resto segue as cores do sistema.">
+  <img width="520" src="diagramas/alto-contraste.svg" alt="Ilustração: o problema já estava presente na versão anterior, a candidata tinha o mesmo comportamento e a correção o resolveu. Antes: a marca branca some sobre o fundo do sistema e o item ativo fica sem destaque. Depois: fundo escuro só atrás da imagem e item ativo sublinhado; o resto segue as cores do sistema.">
   <br>
   <sub><i>Ilustração esquemática reconstruída. Rótulos genéricos; não é captura da aplicação.</i></sub>
 </p>
@@ -55,4 +52,4 @@ A comparação reduz o risco de regressão visual, mas não prova que ela não e
 
 <sub>Diagramas reconstruídos. Código, telas e registros originais são privados.</sub>
 
-[Índice](../README.md) · [02 · Outbox transacional para efeitos externos →](../02-transactional-outbox/README.md)
+[Portfólio](../../README.md) · [Outbox transacional →](../outbox-transacional/README.md)

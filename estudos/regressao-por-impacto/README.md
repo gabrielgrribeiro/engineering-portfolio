@@ -1,16 +1,14 @@
-<sub>[Engineering portfolio](../README.md) › Estudo 03 de 05</sub>
+<sub>[← Portfólio](../../README.md)</sub>
 
-# Refatoração estrutural e seleção de testes por impacto
+# Refatoração e regressão por impacto
 
-| **Autor** | Gabriel Rodrigues Ribeiro |
-|:---|:---|
-| **Contexto** | Plataforma analítica interna |
-| **Stack** | `Python` `pytest` `PostgreSQL` `GitHub Actions` |
-| **Período** | Dezembro de 2026 |
-| **Situação** | O pull request estava aberto e em revisão em 1º de dezembro |
-| **PDF** | [impact-based-regression.pdf](impact-based-regression.pdf) · 2 páginas |
+Gabriel Rodrigues Ribeiro · Dezembro de 2026<br>
+Python, pytest, PostgreSQL e GitHub Actions<br>
+[Versão em PDF](regressao-por-impacto.pdf) · 2 páginas
 
-A plataforma começou dentro da pasta de um experimento. Com o tempo, código, SQL, manifestos, testes e instalação continuaram ali, e a release, a CI e a configuração passaram a depender desse layout. Abri um pull request que move tudo para uma raiz própria. A condição era manter o que os consumidores já usam: imports, a API v1, a CLI, o servidor MCP, os papéis SQL e as chaves de configuração dos ambientes instalados, que continuam aceitas ao lado do novo prefixo.
+*Situação registrada em 1º de dezembro de 2026: pull request aberto, sem merge.*
+
+A plataforma analítica interna começou dentro da pasta de um experimento. Com o tempo, código, SQL, manifestos, testes e instalação continuaram ali, e a release, a CI e a configuração passaram a depender desse layout. Abri um pull request que move tudo para uma raiz própria. A condição era manter o que os consumidores já usam: imports, a API v1, a CLI, o servidor MCP, os papéis SQL e as chaves de configuração dos ambientes instalados, que continuam aceitas ao lado do novo prefixo.
 
 ## Conferir o que foi movido
 
@@ -19,7 +17,7 @@ Além da suíte, a mudança foi conferida por conteúdo. Os arquivos movidos for
 Essas conferências cobrem os arquivos e artefatos escolhidos e a suíte integrada. Elas não provam que todo comportamento foi preservado, e as instalações nos servidores não foram verificadas.
 
 <p align="center">
-  <img src="assets/layout-before-after.svg" alt="Diagrama: antes, experimento-inicial/ continha src, sql, tests, manifests, instalação e release, e outros-experimentos/ dependiam desse layout. Depois da mudança, plataforma/ tem raiz própria e preserva imports, API v1, CLI, MCP, papéis SQL e a configuração anterior; experimentos/ passam a consumir a plataforma.">
+  <img width="520" src="diagramas/separacao-da-plataforma.svg" alt="Diagrama: antes, experimento-inicial/ continha src, sql, tests, manifests, instalação e release, e outros-experimentos/ dependiam desse layout. Depois da mudança, plataforma/ tem raiz própria e preserva imports, API v1, CLI, MCP, papéis SQL e a configuração anterior; experimentos/ passam a consumir a plataforma.">
   <br>
   <sub><i>Antes e depois, com nomes genéricos. Não reproduz a árvore real do repositório.</i></sub>
 </p>
@@ -40,7 +38,7 @@ evento que não é PR, ou merge com pais inesperados → desconhecido
 ```
 
 <p align="center">
-  <img src="assets/impact-selector.svg" alt="Diagrama: o diff confirmado do PR entra no seletor, que escolhe entre recorte específico (só os testes daquele recorte), transversal ou desconhecido (suíte integral e contratos) e sem impacto (plataforma fora, com gate explícito).">
+  <img width="520" src="diagramas/selecao-da-regressao.svg" alt="Diagrama: o diff confirmado do PR entra no seletor, que escolhe entre recorte específico (só os testes daquele recorte), transversal ou desconhecido (suíte integral e contratos) e sem impacto (plataforma fora, com gate explícito).">
   <br>
   <sub><i>Do escopo à execução. Os nomes reais dos recortes foram omitidos.</i></sub>
 </p>
@@ -59,4 +57,4 @@ Há uma limitação que vem do próprio desenho. Como o PR altera a CI, o seleto
 
 <sub>Diagramas e pseudocódigo reconstruídos. Código, nomes de módulos e registros originais são privados.</sub>
 
-[← 02 · Outbox transacional para efeitos externos](../02-transactional-outbox/README.md) · [Índice](../README.md) · [04 · Contexto verificável para agentes de IA →](../04-knowledge-for-ai-agents/README.md)
+[← Outbox transacional](../outbox-transacional/README.md) · [Portfólio](../../README.md) · [Contexto para agentes →](../contexto-para-agentes/README.md)

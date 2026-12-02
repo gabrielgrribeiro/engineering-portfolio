@@ -1,36 +1,43 @@
-# Engineering portfolio
+# Gabriel Rodrigues Ribeiro
 
-**Gabriel Rodrigues Ribeiro** · Analista de Inovação Júnior
+Desenvolvimento de software · Backend, integrações e IA aplicada
 
-Cinco estudos sobre trabalhos em sistemas internos entre setembro e dezembro de 2026. Cada um descreve o problema, as decisões técnicas e o que de fato foi verificado, incluindo o que ficou de fora. O código e os registros originais são privados; diagramas e exemplos são reconstruções.
+[LinkedIn](https://www.linkedin.com/in/gabrielgrribeiro/) · [GitHub](https://github.com/gabrielgrribeiro)
 
-## Estudos
+Sou Analista de Inovação Júnior e trabalho no desenvolvimento de sistemas internos. Este portfólio reúne cinco estudos sobre decisões de implementação, testes e os limites do que foi verificado, em trabalhos realizados entre setembro e dezembro de 2026.
 
-| | Estudo | Stack | Período (2026) |
-|:-:|---|---|---|
-| **01** | **[Validação visual de uma refatoração de interface em um preview isolado](01-isolated-ui-validation/README.md)**<br>Comparação entre versões e um problema de alto contraste que já existia antes da refatoração. | `Python` `Django` `HTMX` `Playwright` | nov |
-| **02** | **[Outbox transacional para efeitos em um sistema externo](02-transactional-outbox/README.md)**<br>Intenção gravada na mesma transação, worker com lock consultivo, confirmação por leitura e contenção de falhas. | `Python` `Django` `PostgreSQL` | set–nov |
-| **03** | **[Refatoração estrutural e seleção de testes por impacto](03-impact-based-regression/README.md)**<br>Conferência de contratos e seleção de testes que recorre à suíte integral sempre que o impacto não é conhecido. | `Python` `pytest` `PostgreSQL` `GitHub Actions` | dez |
-| **04** | **[Um serviço MCP somente leitura para dar contexto verificável a agentes de IA](04-knowledge-for-ai-agents/README.md)**<br>Contrato de resposta, proveniência e limites declarados. | `Python` `PostgreSQL` `MCP` `OAuth` | out–dez |
-| **05** | **[Testes automatizados de invariantes e cenários de falha](05-invariant-and-failure-testing/README.md)**<br>Falhas injetadas, concorrência controlada, queda real de processo, suíte de contrato testada contra um executor errado e mutação. | `Python` `Django` `pytest` `PostgreSQL` | out–nov |
+## Estudos de engenharia
 
-## Sistemas envolvidos
+### Validação de interface
 
-| Estudo | Gestão de amostras | Plataforma analítica | Apoio ao laboratório |
-|---|:-:|:-:|:-:|
-| 01 · Validação visual | ● | | |
-| 02 · Outbox transacional | ● | | |
-| 03 · Seleção de testes por impacto | | ● | |
-| 04 · Contexto para agentes de IA | | ● | |
-| 05 · Invariantes e cenários de falha | ● | ● | ● |
+Comparação de duas versões de uma aplicação Django e HTMX em um ambiente isolado, com dados fictícios. O roteiro incluiu navegação por teclado e alto contraste, onde encontrou um defeito que já existia antes da refatoração.
 
-## Como cada estudo está organizado
+[Ler estudo](estudos/validacao-de-interface/README.md) · [PDF · 2 páginas](estudos/validacao-de-interface/validacao-de-interface.pdf)
 
-```
-NN-nome-do-estudo/
-├── README.md     texto completo, com os diagramas
-├── nome.pdf      a mesma versão em duas páginas
-└── assets/       diagramas em SVG
-```
+### Outbox transacional
 
-Todos terminam com uma seção sobre o que foi verificado e o que ficou fora do escopo.
+Registro de uma operação e da intenção de envio na mesma transação PostgreSQL. O estudo acompanha o processamento pelo worker, a confirmação por leitura e a suspensão do despacho quando o resultado externo fica incerto ou é rejeitado.
+
+[Ler estudo](estudos/outbox-transacional/README.md) · [PDF · 2 páginas](estudos/outbox-transacional/outbox-transacional.pdf)
+
+### Regressão por impacto
+
+Separação de uma plataforma da estrutura do experimento em que nasceu, com conferência dos contratos existentes. A seleção de testes considera o diff e recorre à suíte integral quando o impacto é transversal ou desconhecido.
+
+[Ler estudo](estudos/regressao-por-impacto/README.md) · [PDF · 2 páginas](estudos/regressao-por-impacto/regressao-por-impacto.pdf)
+
+### Contexto para agentes de IA
+
+Um serviço MCP somente leitura que fornece fatos, fontes, lacunas e limites em um contrato definido. O estudo distingue o que está implementado das decisões de arquitetura ainda propostas e explica como a disponibilidade é calculada.
+
+[Ler estudo](estudos/contexto-para-agentes/README.md) · [PDF · 2 páginas](estudos/contexto-para-agentes/contexto-para-agentes.pdf)
+
+### Testes de invariantes e falhas
+
+Erros de rede, concorrência controlada e encerramento de processo usados para verificar regras que precisam continuar válidas. O estudo também reúne testes de autorização, isolamento e um caso em que a mutação mostrou que o teste passava por um motivo diferente do esperado.
+
+[Ler estudo](estudos/testes-de-invariantes/README.md) · [PDF · 2 páginas](estudos/testes-de-invariantes/testes-de-invariantes.pdf)
+
+---
+
+Os PDFs apresentam cada estudo em duas páginas. Código, dados e registros originais são privados; diagramas e exemplos foram reconstruídos para esta apresentação.
