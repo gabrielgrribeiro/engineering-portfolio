@@ -1,32 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="858" viewBox="0 0 520 858" role="img" aria-labelledby="title description">
+<!-- Mona Sans © GitHub, Inc., SIL Open Font License 1.1 (subconjunto embutido) -->
 <title id="title">Falhas e invariantes do gate</title>
 <desc id="description">O teste cria 18 candidatos fictícios para cada cenário e usa o worker real com transporte HTTP falso. As falhas são HTTP 500, 401 ou 403, bloqueio de borda, timeout, falha de transporte, erro de aplicação, ACK inválido e ausência do marcador. Em todos os modos, o teste confere exatamente um envio, fora de transação do banco, 17 efeitos intactos em PENDING e zero tentativas, gate SUSPENDED e log de erro com a transição.</desc>
 <rect x="1" y="1" width="518" height="856" rx="12" fill="#fcfbf8" stroke="#d9e1e5"/>
-<text x="28" y="43" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" text-anchor="start">Um invariante, várias falhas</text>
-<text x="28" y="80" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">18 candidatos fictícios por cenário</text>
+<text x="28" y="43" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="26" font-weight="600" text-anchor="start">Um invariante, várias falhas</text>
+<text x="28" y="80" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">18 candidatos fictícios por cenário</text>
 <rect x="28" y="110" width="464" height="196" rx="8" fill="#f8efe8" stroke="#b86a3c" stroke-width="1.5"/>
-<text x="48" y="148" fill="#9b5129" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Transporte HTTP falso</text>
-<text x="48" y="186" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">HTTP 500 · 401/403</text>
-<text x="48" y="215" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Bloqueio de borda · timeout</text>
-<text x="48" y="244" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Falha de transporte · erro de aplicação</text>
-<text x="48" y="273" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">ACK inválido · marcador ausente</text>
+<text x="48" y="148" fill="#9b5129" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Transporte HTTP falso</text>
+<text x="48" y="186" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">HTTP 500 · 401/403</text>
+<text x="48" y="215" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Bloqueio de borda · timeout</text>
+<text x="48" y="244" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Falha de transporte · erro de aplicação</text>
+<text x="48" y="273" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">ACK inválido · marcador ausente</text>
 <path d="M260 308 L260 335" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 335 L260 343 L265 335" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="28" y="366" width="464" height="92" rx="8" fill="#173b4d" stroke="#173b4d" stroke-width="1.5"/>
-<text x="48" y="402" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Worker real</text>
-<text x="48" y="435" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Processamento da fila de efeitos</text>
+<text x="48" y="402" fill="#ffffff" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Worker real</text>
+<text x="48" y="435" fill="#ffffff" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Processamento da fila de efeitos</text>
 <path d="M260 460 L260 487" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 487 L260 495 L265 487" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="28" y="538" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Asserções em todos os cenários</text>
+<text x="28" y="538" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Asserções em todos os cenários</text>
 <circle cx="36" cy="572" r="4" fill="#17665f"/>
-<text x="54" y="579" fill="#17665f" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Exatamente um envio.</text>
+<text x="54" y="579" fill="#17665f" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Exatamente um envio.</text>
 <circle cx="36" cy="618" r="4" fill="#173b4d"/>
-<text x="54" y="625" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Envio fora de transação do banco.</text>
+<text x="54" y="625" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Envio fora de transação do banco.</text>
 <circle cx="36" cy="664" r="4" fill="#173b4d"/>
-<text x="54" y="671" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">17 efeitos intactos: PENDING,</text>
+<text x="54" y="671" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">17 efeitos intactos: PENDING,</text>
 <circle cx="36" cy="740" r="4" fill="#b86a3c"/>
-<text x="54" y="747" fill="#9b5129" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Gate SUSPENDED.</text>
+<text x="54" y="747" fill="#9b5129" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Gate SUSPENDED.</text>
 <circle cx="36" cy="786" r="4" fill="#173b4d"/>
-<text x="54" y="793" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Log de erro com a transição.</text>
-<text x="54" y="700" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">zero tentativas.</text>
+<text x="54" y="793" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Log de erro com a transição.</text>
+<text x="54" y="700" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">zero tentativas.</text>
 </svg>

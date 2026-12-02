@@ -1,31 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="760" viewBox="0 0 520 760" role="img" aria-labelledby="title description">
+<!-- Mona Sans © GitHub, Inc., SIL Open Font License 1.1 (subconjunto embutido) -->
 <title id="title">Camadas do serviço de contexto</title>
 <desc id="description">Arquitetura conceitual proposta. Fontes originais identificadas por hash alimentam o núcleo com PostgreSQL e regras determinísticas. Uma API fornece o contrato versionado. O adaptador MCP apenas traduz chamadas, sem SQL ou regras próprias. O agente recebe fatos, fontes, lacunas e limites. A estrutura orienta o consumo, mas não garante o comportamento do agente.</desc>
 <rect x="1" y="1" width="518" height="758" rx="12" fill="#fcfbf8" stroke="#d9e1e5"/>
-<text x="28" y="43" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="600" text-anchor="start">Contexto fornecido ao agente</text>
+<text x="28" y="43" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="26" font-weight="600" text-anchor="start">Contexto fornecido ao agente</text>
 <rect x="28" y="76" width="464" height="92" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.5"/>
-<text x="48" y="112" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Fontes</text>
-<text x="48" y="145" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Originais identificados por hash.</text>
+<text x="48" y="112" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Fontes</text>
+<text x="48" y="145" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Originais identificados por hash.</text>
 <path d="M260 170 L260 188" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 188 L260 196 L265 188" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="28" y="198" width="464" height="92" rx="8" fill="#173b4d" stroke="#173b4d" stroke-width="1.5"/>
-<text x="48" y="234" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Núcleo com PostgreSQL</text>
-<text x="48" y="267" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Regras determinísticas.</text>
+<text x="48" y="234" fill="#ffffff" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Núcleo com PostgreSQL</text>
+<text x="48" y="267" fill="#ffffff" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Regras determinísticas.</text>
 <path d="M260 292 L260 310" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 310 L260 318 L265 310" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="28" y="320" width="464" height="92" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.5"/>
-<text x="48" y="356" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">API</text>
-<text x="48" y="389" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Contrato de resposta versionado.</text>
+<text x="48" y="356" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">API</text>
+<text x="48" y="389" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Contrato de resposta versionado.</text>
 <path d="M260 414 L260 432" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 432 L260 440 L265 432" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="28" y="442" width="464" height="92" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.5"/>
-<text x="48" y="478" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Adaptador MCP</text>
-<text x="48" y="511" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Tradução, sem SQL ou regra própria.</text>
+<text x="48" y="478" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Adaptador MCP</text>
+<text x="48" y="511" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Tradução, sem SQL ou regra própria.</text>
 <path d="M260 536 L260 554" fill="none" stroke="#17665f" stroke-width="2"/>
 <path d="M255 554 L260 562 L265 554" fill="none" stroke="#17665f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="28" y="564" width="464" height="92" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.5"/>
-<text x="48" y="600" fill="#173b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" text-anchor="start">Agente consumidor</text>
-<text x="48" y="633" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Fatos, fontes, lacunas e limites.</text>
-<text x="28" y="695" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Arquitetura proposta; não representa</text>
-<text x="28" y="724" fill="#526570" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">a implantação física.</text>
+<text x="48" y="600" fill="#173b4d" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="24" font-weight="600" text-anchor="start">Agente consumidor</text>
+<text x="48" y="633" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Fatos, fontes, lacunas e limites.</text>
+<text x="28" y="695" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">Arquitetura proposta; não representa</text>
+<text x="28" y="724" fill="#526570" font-family='"Mona Sans", "Segoe UI", system-ui, sans-serif' font-size="22" font-weight="400" text-anchor="start">a implantação física.</text>
 </svg>
