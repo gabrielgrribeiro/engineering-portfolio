@@ -1,8 +1,14 @@
+<sub>[Engineering portfolio](../README.md) › Estudo 03 de 05</sub>
+
 # Refatoração estrutural e seleção de testes por impacto
 
-*Python, pytest, PostgreSQL e GitHub Actions em uma plataforma analítica interna. Dezembro de 2026. O pull request estava aberto e em revisão em 1º de dezembro.*
-
-Gabriel Rodrigues Ribeiro · Versão em PDF: [impact-based-regression.pdf](impact-based-regression.pdf)
+| **Autor** | Gabriel Rodrigues Ribeiro |
+|:---|:---|
+| **Contexto** | Plataforma analítica interna |
+| **Stack** | `Python` `pytest` `PostgreSQL` `GitHub Actions` |
+| **Período** | Dezembro de 2026 |
+| **Situação** | O pull request estava aberto e em revisão em 1º de dezembro |
+| **PDF** | [impact-based-regression.pdf](impact-based-regression.pdf) · 2 páginas |
 
 A plataforma começou dentro da pasta de um experimento. Com o tempo, código, SQL, manifestos, testes e instalação continuaram ali, e a release, a CI e a configuração passaram a depender desse layout. Abri um pull request que move tudo para uma raiz própria. A condição era manter o que os consumidores já usam: imports, a API v1, a CLI, o servidor MCP, os papéis SQL e as chaves de configuração dos ambientes instalados, que continuam aceitas ao lado do novo prefixo.
 
@@ -11,6 +17,12 @@ A plataforma começou dentro da pasta de um experimento. Com o tempo, código, S
 Além da suíte, a mudança foi conferida por conteúdo. Os arquivos movidos foram comparados byte a byte com a base. Mapas de identidade, o hash de código de um componente e os digests de um registro sintético também bateram antes e depois, assim como as migrações SQL. A instalação editável com lock passou no `pip check`, e um wheel instalado a partir de uma árvore sem a pasta do experimento mostrou que a dependência estrutural tinha sido de fato removida. Os pacotes de release foram extraídos e validados por manifesto.
 
 Essas conferências cobrem os arquivos e artefatos escolhidos e a suíte integrada. Elas não provam que todo comportamento foi preservado, e as instalações nos servidores não foram verificadas.
+
+<p align="center">
+  <img src="assets/layout-before-after.svg" alt="Diagrama: antes, experimento-inicial/ continha src, sql, tests, manifests, instalação e release, e outros-experimentos/ dependiam desse layout. Depois da mudança, plataforma/ tem raiz própria e preserva imports, API v1, CLI, MCP, papéis SQL e a configuração anterior; experimentos/ passam a consumir a plataforma.">
+  <br>
+  <sub><i>Antes e depois, com nomes genéricos. Não reproduz a árvore real do repositório.</i></sub>
+</p>
 
 ## Regressão escolhida pelo diff
 
@@ -27,6 +39,12 @@ mais de um recorte → transversal;  nenhum → sem impacto
 evento que não é PR, ou merge com pais inesperados → desconhecido
 ```
 
+<p align="center">
+  <img src="assets/impact-selector.svg" alt="Diagrama: o diff confirmado do PR entra no seletor, que escolhe entre recorte específico (só os testes daquele recorte), transversal ou desconhecido (suíte integral e contratos) e sem impacto (plataforma fora, com gate explícito).">
+  <br>
+  <sub><i>Do escopo à execução. Os nomes reais dos recortes foram omitidos.</i></sub>
+</p>
+
 `desconhecido` e `transversal` rodam a suíte integral e os testes de contrato. Um check de gate só aprova quando o recorte escolhido rodou e passou, e recusa os casos de seletor com falha, suíte integral omitida ou recorte reprovado. Duas buscas no repositório evitam reduções indevidas. Se outro teste passar a citar a ferramenta de release, o recorte *release* vira `desconhecido`. Um pacote só é tratado como sem impacto quando a busca comprova que ninguém o consome.
 
 A segurança do seletor depende de a lista estar certa. Um arquivo classificado no recorte errado reduziria a cobertura sem aviso. As buscas e a regra de cair em `desconhecido` diminuem esse risco, mas não substituem a revisão da lista a cada mudança de estrutura.
@@ -39,4 +57,6 @@ Há uma limitação que vem do próprio desenho. Como o PR altera a CI, o seleto
 
 ---
 
-Diagramas e pseudocódigo reconstruídos. Código, nomes de módulos e registros originais são privados.
+<sub>Diagramas e pseudocódigo reconstruídos. Código, nomes de módulos e registros originais são privados.</sub>
+
+[← 02 · Outbox transacional para efeitos externos](../02-transactional-outbox/README.md) · [Índice](../README.md) · [04 · Contexto verificável para agentes de IA →](../04-knowledge-for-ai-agents/README.md)

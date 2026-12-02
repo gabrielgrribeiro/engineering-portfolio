@@ -1,14 +1,25 @@
+<sub>[Engineering portfolio](../README.md) › Estudo 02 de 05</sub>
+
 # Outbox transacional para efeitos em um sistema externo
 
-*Python, Django e PostgreSQL em uma aplicação interna de gestão de amostras de laboratório. Setembro a novembro de 2026.*
-
-Gabriel Rodrigues Ribeiro · Versão em PDF: [transactional-outbox.pdf](transactional-outbox.pdf)
+| **Autor** | Gabriel Rodrigues Ribeiro |
+|:---|:---|
+| **Contexto** | Aplicação interna de gestão de amostras de laboratório |
+| **Stack** | `Python` `Django` `PostgreSQL` |
+| **Período** | Setembro a novembro de 2026 |
+| **PDF** | [transactional-outbox.pdf](transactional-outbox.pdf) · 2 páginas |
 
 Na aplicação, cada movimentação de amostra (separação, entrega ao laboratório, devolução) é um fato gravado no PostgreSQL. Alguns desses fatos também precisam virar uma anotação em um sistema externo, acessado por HTTP. O desenho parte de uma regra simples: o estado local é a autoridade e a anotação é consequência dele. Se o sistema externo estiver lento, fora do ar ou devolver algo ambíguo, a operação continua registrada e nada é desfeito.
 
 ## Fato e intenção no mesmo commit
 
 O outbox foi implementado como uma tabela de efeitos ligada ao evento operacional. Quando um evento elegível é salvo, a intenção de anotação nasce na mesma transação, no estado `PENDING`, por meio de um `get_or_create` que evita duplicar a intenção. Cada evento tem um `operation_id` único e uma sequência única por item. Com isso, reenviar a mesma operação não cria um segundo fato no banco local. Escritas concorrentes passam por locks de linha na solicitação e no item, além de um controle de revisão. A resposta web termina no commit local, sem esperar o sistema externo.
+
+<p align="center">
+  <img src="assets/outbox-flow.svg" alt="Diagrama: na mesma transação PostgreSQL, o evento do item (operation_id único) e a intenção de efeito (PENDING) são gravados em um commit único, e a resposta web sai em seguida. Fora do request, o worker faz o envio HTTP e o readback no sistema externo, com desfecho CONFIRMED, UNKNOWN ou REJECTED. O sistema externo nunca entra na transação local.">
+  <br>
+  <sub><i>Fluxo conceitual do outbox. Nomes simplificados; não reproduz o esquema da aplicação.</i></sub>
+</p>
 
 ## O worker
 
@@ -18,11 +29,23 @@ O processamento roda fora do request, como comando de gerenciamento do Django. A
 
 Os registros do projeto não mostram chave de idempotência no sistema externo, então a proteção contra anotação repetida fica na aplicação. Antes de qualquer chamada, a tentativa é contada e o efeito passa de `PENDING` para `EFFECT_UNKNOWN`, em transação própria. Se o processo cair no meio do envio, o efeito já está marcado como incerto. Um ACK HTTP não basta para declarar sucesso: o efeito só vira `CONFIRMED` quando uma leitura posterior encontra no sistema externo um marcador que identifica a solicitação e a operação. Um efeito incerto só volta a ser enviado depois que uma reconciliação por leitura indicar que a anotação não existe, e só em um ciclo posterior.
 
+<p align="center">
+  <img src="assets/effect-states.svg" alt="Diagrama de estados: PENDING passa a EFFECT_UNKNOWN antes do envio. De EFFECT_UNKNOWN, o efeito vai para CONFIRMED quando o marcador é lido, ou para REJECTED diante de rejeição explícita. Só volta a PENDING quando a reconciliação comprova a ausência, e apenas em ciclo posterior.">
+  <br>
+  <sub><i>Estados de um efeito. Em <code>EFFECT_UNKNOWN</code>, novo envio fica bloqueado até a reconciliação.</i></sub>
+</p>
+
 Esse desenho reduz a chance de duplicidade, mas não a elimina. Ele depende de a leitura refletir o estado real do sistema externo: se uma anotação já gravada não aparecer na leitura, a reconciliação pode liberar um novo envio.
 
 ## Uma falha não pode virar várias
 
 Uma reprodução local do worker, com transporte HTTP simulado, mostrou que o estado incerto protegia cada efeito isoladamente, mas não a fila. Depois de um erro 500, de um timeout ou de uma falha de leitura, o worker seguia para os próximos candidatos, e cada um recebia sua tentativa. A correção foi um gate de despacho persistente: uma linha única no banco, com `CHECK` limitando os estados a `READY`, `IN_FLIGHT` (com o efeito ativo) e `SUSPENDED`. O primeiro desfecho incerto ou rejeitado suspende o despacho, e a retomada exige uma ação explícita e auditada.
+
+<p align="center">
+  <img src="assets/dispatch-gate.svg" alt="Ilustração: sem gate, cada um dos seis candidatos recebe uma tentativa. Com gate, há no máximo uma tentativa e o despacho fica suspenso.">
+  <br>
+  <sub><i>Ilustração do comportamento na reprodução simulada.</i></sub>
+</p>
 
 ## Testes e limites
 
@@ -30,4 +53,6 @@ Os testes de persistência rodam em um cluster PostgreSQL local descartável. A 
 
 ---
 
-Diagramas reconstruídos. Código, esquemas e registros originais são privados.
+<sub>Diagramas reconstruídos. Código, esquemas e registros originais são privados.</sub>
+
+[← 01 · Validação visual de uma refatoração de interface](../01-isolated-ui-validation/README.md) · [Índice](../README.md) · [03 · Refatoração estrutural e seleção de testes por impacto →](../03-impact-based-regression/README.md)

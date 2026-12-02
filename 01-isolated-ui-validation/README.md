@@ -1,8 +1,13 @@
+<sub>[Engineering portfolio](../README.md) › Estudo 01 de 05</sub>
+
 # Validação visual de uma refatoração de interface em um preview isolado
 
-*Aplicação web interna de gestão de amostras de laboratório, em Python, Django e HTMX, com testes de navegador em Playwright. Novembro de 2026.*
-
-Gabriel Rodrigues Ribeiro · Versão em PDF: [isolated-ui-validation.pdf](isolated-ui-validation.pdf)
+| **Autor** | Gabriel Rodrigues Ribeiro |
+|:---|:---|
+| **Contexto** | Aplicação web interna de gestão de amostras de laboratório |
+| **Stack** | `Python` `Django` `HTMX` · testes de navegador em `Playwright` |
+| **Período** | Novembro de 2026 |
+| **PDF** | [isolated-ui-validation.pdf](isolated-ui-validation.pdf) · 2 páginas |
 
 Em novembro de 2026, abri um pull request que refatora a camada de apresentação de uma aplicação interna: um único shell, tokens visuais compartilhados e o mesmo padrão de tela para solicitação, operação, recebimento, movimentação e retenção. Uma mudança desse alcance costuma quebrar coisas que os testes unitários não percebem, como uma tabela que transborda no celular, um erro de validação que aparece como lista vazia ou um foco de teclado escondido atrás do cabeçalho.
 
@@ -11,6 +16,12 @@ O objetivo era comparar a versão anterior com a nova de forma reproduzível, se
 ## Um preview que não grava nada
 
 O pull request incluiu um harness local que renderiza os templates de cada checkout com fixtures fictícias. Uma asserção na inicialização exige o banco *dummy* do Django, as integrações apontam para um domínio `.invalid` e qualquer método diferente de GET ou HEAD é rejeitado antes de chegar à view. O navegador de teste usava um perfil temporário, sem service workers, e o roteamento só deixava passar as duas origens locais. Dentro desses limites, um teste malfeito produz uma captura errada, não um registro gravado.
+
+<p align="center">
+  <img src="assets/preview-isolation.svg" alt="Diagrama: dentro de um ambiente loopback isolado, o Playwright, com perfil temporário, acessa a versão anterior (commit fixado, origem A) e a versão candidata (commit fixado, origem B). As duas usam dados fictícios: banco dummy, integrações .invalid e escrita respondida com 405. Qualquer outra origem é bloqueada pelo roteamento.">
+  <br>
+  <sub><i>Isolamento do preview. Diagrama reconstruído; não representa a arquitetura da aplicação.</i></sub>
+</p>
 
 ## Duas versões, o mesmo roteiro
 
@@ -24,6 +35,12 @@ No modo de alto contraste do sistema operacional (`forced-colors: active`), o na
 
 O mesmo comportamento aparecia na versão anterior. Não era regressão da refatoração: era um defeito antigo, que só foi notado porque o roteiro passou a cobrir esse modo.
 
+<p align="center">
+  <img src="assets/forced-colors-before-after.svg" alt="Ilustração: o problema já estava presente na versão anterior, a candidata tinha o mesmo comportamento e a correção o resolveu. Antes: a marca branca some sobre o fundo do sistema e o item ativo fica sem destaque. Depois: fundo escuro só atrás da imagem e item ativo sublinhado; o resto segue as cores do sistema.">
+  <br>
+  <sub><i>Ilustração esquemática reconstruída. Rótulos genéricos; não é captura da aplicação.</i></sub>
+</p>
+
 A correção ficou no CSS: `forced-color-adjust: none` aplicado só à imagem da marca, sobre um fundo escuro restrito a ela, e sublinhado nos links ativos. O resto da interface continua usando as cores do sistema. O diff da correção se limita à folha de estilo, à versão do asset e do cache do shell, e ao teste de cache correspondente.
 
 ## Depois da correção
@@ -36,4 +53,6 @@ A comparação reduz o risco de regressão visual, mas não prova que ela não e
 
 ---
 
-Diagramas reconstruídos. Código, telas e registros originais são privados.
+<sub>Diagramas reconstruídos. Código, telas e registros originais são privados.</sub>
+
+[Índice](../README.md) · [02 · Outbox transacional para efeitos externos →](../02-transactional-outbox/README.md)
