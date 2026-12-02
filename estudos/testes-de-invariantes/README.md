@@ -13,7 +13,10 @@ Os testes reunidos aqui partem de uma pergunta diferente de "a função devolve 
 O despacho de anotações para um sistema externo tem uma regra central: uma falha não pode virar várias. O teste cria dezoito efeitos fictícios e roda o worker real contra um transporte HTTP falso, que pode responder com erro 500, 401 ou 403, bloqueio de borda, timeout, falha de transporte, erro de aplicação, ACK malformado ou confirmação sem o marcador esperado. Em todos os modos, as asserções são as mesmas.
 
 <p align="center">
-  <img width="520" src="diagramas/falhas-e-invariantes.svg" alt="Diagrama: 18 candidatos fictícios, em cada modo de falha (HTTP 500, 401/403, bloqueio, timeout, transporte, erro de app, ACK inválido e sem marcador), passam pelo worker real com transporte falso. Em todos os modos, os invariantes conferidos são: exatamente 1 envio, envio fora de transação do banco, 17 efeitos intactos (PENDING, 0 tentativas), gate SUSPENDED e log de erro com a transição.">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/falhas-e-invariantes.svg">
+    <img width="100%" src="diagramas/falhas-e-invariantes.svg" alt="Diagrama: 18 candidatos fictícios, em cada modo de falha (HTTP 500, 401/403, bloqueio, timeout, transporte, erro de app, ACK inválido e sem marcador), passam pelo worker real com transporte falso. Em todos os modos, os invariantes conferidos são: exatamente 1 envio, envio fora de transação do banco, 17 efeitos intactos (PENDING, 0 tentativas), gate SUSPENDED e log de erro com a transição.">
+  </picture>
   <br>
   <sub><i>Matriz do teste do gate de despacho. Diagrama reconstruído; os modos e asserções seguem o teste existente.</i></sub>
 </p>
@@ -27,7 +30,10 @@ Para a concorrência, o transporte tem um modo que trava dentro do envio até re
 A queda de processo é real: um subprocesso entra no despacho e chama `os._exit(23)`, que encerra o subprocesso sem executar blocos `finally`. Ao reconectar, o teste confere que o gate continua `IN_FLIGHT`, que nenhum outro efeito consegue sair e que a retomada auditada não reenvia o efeito interrompido.
 
 <p align="center">
-  <img width="520" src="diagramas/queda-e-retomada.svg" alt="Linha do tempo: o subprocesso entra no despacho; os._exit(23) encerra sem executar blocos finally; na reconexão, o gate ainda está IN_FLIGHT; outro efeito fica bloqueado, com 0 envios; a retomada auditada não reenvia, e o efeito segue UNKNOWN.">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/queda-e-retomada.svg">
+    <img width="100%" src="diagramas/queda-e-retomada.svg" alt="Linha do tempo: o subprocesso entra no despacho; os._exit(23) encerra sem executar blocos finally; na reconexão, o gate ainda está IN_FLIGHT; outro efeito fica bloqueado, com 0 envios; a retomada auditada não reenvia, e o efeito segue UNKNOWN.">
+  </picture>
   <br>
   <sub><i>A queda é real: o processo filho termina sem executar blocos <code>finally</code>.</i></sub>
 </p>

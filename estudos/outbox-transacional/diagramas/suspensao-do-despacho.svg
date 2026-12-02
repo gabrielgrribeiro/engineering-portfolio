@@ -1,41 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="496" viewBox="0 0 520 496" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
   <title id="title">Suspensão do despacho após a primeira falha</title>
   <desc id="desc">Comparação conceitual da reprodução com transporte HTTP simulado e falha no envio. Sem gate, o worker segue tentando os demais candidatos. Com um gate persistente, o primeiro desfecho incerto ou rejeitado suspende o despacho e os demais candidatos não recebem tentativa. A retomada exige ação explícita e auditada.</desc>
+  <style id="fontes-embutidas">
+    /* Fontes embutidas geradas por ferramentas/embutir_fontes.py. Diagrama Sans: subconjunto modificado da Mona Sans, Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), com Reserved Font Name "Mona". Diagrama Mono: subconjunto modificado da Cascadia Code, Copyright (c) 2019 - Present, Microsoft Corporation, com Reserved Font Name Cascadia Code. Ambas sob a SIL Open Font License 1.1; texto integral em ferramentas/fontes/. */
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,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) format("woff2"); }
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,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) format("woff2"); }
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: "Diagrama Sans", "Segoe UI", system-ui, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 600; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: "Diagrama Mono", Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="496" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">Falha no envio, em simulação</text>
-  <text x="24" y="99" class="label">Sem gate</text>
-  <rect x="24" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="102" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="180" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="258" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="336" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="414" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <text x="24" y="209">O worker tenta os próximos candidatos.</text>
-  <path d="M24 242 H496" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="24" y="287" class="label teal">Com gate persistente</text>
-  <rect x="24" y="310" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="102" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="180" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="258" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="336" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="414" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <text x="24" y="400">Primeiro desfecho incerto ou rejeitado:</text>
-  <text x="24" y="430" class="strong teal">despacho suspenso.</text>
-  <text x="24" y="472" class="muted">Retomada explícita e auditada.</text>
+  <rect x="0.75" y="0.75" width="958.5" height="248.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <text x="32" y="76" class="t">Sem gate</text>
+  <rect x="252" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="314" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="376" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="438" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="500" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="562" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <text x="650" y="66">O worker segue para os próximos</text>
+  <text x="650" y="88">candidatos: uma tentativa por vez.</text>
+  <path d="M32 126 H928" stroke="#d9e1e5" stroke-width="1.5"/>
+  <text x="32" y="176" class="t teal">Com gate persistente</text>
+  <rect x="252" y="146" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="314" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="376" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="438" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="500" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="562" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="650" y="166">Primeiro desfecho incerto ou</text>
+  <text x="650" y="188">rejeitado: <tspan class="t teal">despacho suspenso.</tspan></text>
+  <text x="32" y="228" class="s m">Retomada explícita e auditada. Reprodução com transporte HTTP simulado.</text>
 </svg>

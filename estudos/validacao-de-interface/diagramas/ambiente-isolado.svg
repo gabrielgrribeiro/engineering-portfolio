@@ -1,47 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="638" viewBox="0 0 520 638" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
   <title id="title">O mesmo roteiro, duas versões</title>
   <desc id="desc">Em loopback, o Playwright usa um perfil temporário sem service workers para comparar dois commits fixados, em origens locais distintas. As duas versões usam dados fictícios, banco dummy e integrações .invalid. Apenas GET e HEAD são aceitos; outras origens são bloqueadas.</desc>
+  <style id="fontes-embutidas">
+    /* Fontes embutidas geradas por ferramentas/embutir_fontes.py. Diagrama Sans: subconjunto modificado da Mona Sans, Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), com Reserved Font Name "Mona". Diagrama Mono: subconjunto modificado da Cascadia Code, Copyright (c) 2019 - Present, Microsoft Corporation, com Reserved Font Name Cascadia Code. Ambas sob a SIL Open Font License 1.1; texto integral em ferramentas/fontes/. */
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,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) format("woff2"); }
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,d09GMgABAAAAAAwwAA4AAAAAGLQAAAvVAAIG6QAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbiTgcKgZgP1NUQVRIAIEcCpN8j3oBNgIkA4EEC0YABCAFjB4HIBt3FTOjVqTfEfwfFuSI24Jb9QglCiIeS9Sza1OcKFrUPS1Qz3xaC7bC+cF5CzZ3oc21wVMdfdU+j3qEJLM89L8f7c68v2KaEI9kk0QW8dAtNLxlDqVYw/sORLEfvz15qt+9qWCSmM4QGqXRMiERMgm6eLThcVv/wNreM7qwR9QAo8fGsBvj4ylcFVxEoBfFRbb1ozsAttasYFRdpoqzJVB9RnmY200PQTj76s2YM1pVGNduykwjni8g5wvgPxASUADAqLXS7jzLME1Qfb1wYZvyYWN2Z3GuM0+wUxPg/XkEtRtC/ZGxYRXJpIDsuQAqGZeKUBFGAesmS+XzAXGeDDO5v3xVT/kr2YpCJUyeCeXomNcRMAyQKX9NtObI/xsGrdqnh44U0cD5zsWhXuDMQYEC4vbVgV6AQUJQYfcKV0yl3grzHAYdeqmVjp7RAp+88UlIqVCkUKq1eqNpKWcCJmEqpqN6YmBGZpKZ4kRbBdXDIoRCTPScmIZeEQzCDDdyk9Q0hBFCD9nmcbQ91s1HozMdHQThHAWAIMoEMzWyClYEGko/ihkezClCvbcwrSmuBcWoJjOyi1QBfZzaKFWg3zuSPZSrtROUWnyEJTSgI5k2XRlwLhMlUkNBe2anWgTFu+Gi0B64gLtIURHksJAJnC/FGbx5iKpwIuDE8vyhuFzAis8L9O/ByHwQpBwWbSVClQOGFklPCSzG/FPoN0UmomVgo2QhWqjaICw0vMXFO6UJg0FlUgBUCg4mK3jGGNEMWpmmVSouAX8KTjWLtUqdVKKjcsube7XVV2Rhn8CsMvRFVH49cq4MoF8oWIYjrwxXxnOSqKmukpbMVpTeAabqeo2B6rX46RiroUaVQg1q8xnVFSjr1/ivvbwdKzeHAnoPuRoc5g1TlVeDndcvND1GdLDQ2sxO95ZBJkWrVSsoQi5CY0M9PyEyIdWTqVmikWt1AhjUK4RKgxCG1OhIpDY8HCXiLgs0BjWirhLjuY7PhWLi6Bh0IpFf6FSpwuTsJI5SgRJEhUCqefXn14LrNnN9iwxn6/I2teyQL+Ig4OSpxDmq8OVo/ubMR8/mycEN63538i0J4KsWUkCA7NGPxDojRMxgmsIu+vx6+xAH4P6DwVEOB7n5pKGbE4pyNQExr1pAUMQ6Ak9amWZk0O4Nuh/VlBbdUCij0aCDzpBhI8776ufCaNnkUo26DFwV5uPDXevxBx7cm461bBuFhSGQYXkgh3pvQxbpVnMK6zuB/ym5kAXKeqXRBYoiKSednOHUoO1ihsbUq7qCkHEFv9RzycXb7TLfGF2d+fNz2/X09nR0dC6/j2M3WKAp/jg0WQA05rfzKjL7AAe9p6amOPOnp3GGyUlgYoK2jHOk+FS0W+Ezid8+5T3+IPIcNGUcfhS5ZY/fQSswyXShGlirgXQ1rHJiHD9sdAYG7puCpokJgE2FzNMRaELBOqc1Quj4Mbv5by2EXFS0p2LIabDB1Nsk2MI6VMEgtgpVw0n2rkGIRbZQA3d0iqefwxrhM2ha67Low6lkSEM7pEX7dQD25seaJxPAD3qK+NZMhsFdB/BkjsyvQ9CeVmy92aiMtQrpxuwmWc+vUtnkOT0FTQ+sgVWQg7QbQgCaDoLe3bhwckqDdj5dpRy2+a6mjRVz582ZvF1bh7ToNG0DGNpspXiYXt8WNmnYCtiJuCSLaJoGyXxWMFW74714F2vGvz9O89X71onns/tAhPHvOrlpKhhWwM+fr0+tRmDTLJsIbY3gbXe6zpl/+FxWMsd54a5r0HQFOHQ3c3KsheZXHJsnB/aJmR9WIQQC4MVgao0G0jRkGi4HsKD2NotN8fQ1nP46Ml8FrsD3cy+SAdHw63PRm8ah6aBvyYnnyHw2amwMmRWVUnz0CWy7vP2dAufAui1hKNYeR9Tz39pIj99FLvWf5Prr2iWryztarcfbOjqsbW3WjnL+S9zTpvCzn+tWEtIgKMBr65VBPp4NHOkc+ZDL1fS0q6kkpQtp5OYEKmsbCjDgMHP1+5kVFm+/aty/2uK9/FJ0mH8HA+KxTVrq4NAgdXCztoVaLKL68PxFb9fmK8SVAt4QpeYNVQrEZH3+40V4vlq3SEiB4pmIlrVssUWnK96/lm2JoPpr+am68rLUvtocxcrfVhbPkPr5I7oCfltvZsnTznOkUiIQKiXkZbfRhcB7Zv26D2KWwqilqz9Y8/OMFVzDqmQ8A6PhGapkYj5DfG9vW6f31NvW23/PEPzSttZAMj4pIUCuihJKKqhycQUfJOFqwgXn1ul/NwIS+4Ei+KJqOc/AMDxDtVzk1C6pKC8XVwiiWgLIhBZfFmUUeKefFBkptdgwqCiWNKeImLzZy4/FxZkCizJpkuUn7xkxFEjY1mTpg90joSb+lxt/19vUY//TBFHWzgTK2Q2S9aTswwGvdHL+KMUIjD1kkVpXyFtqr90MTpUoyoRJLdZZ88UFjTEicy4OrnKUElVOdN97jqD+RFlzWa2sgFRpq0V+rf6aluYWqxGcvzmHcSic2/A6Q8yXAS32D51JiKrEPD1F8WbFOxQRTMbf2Jrhb+aMdA2HpjcHSmMTYubHx0TxJUxpiUTNB6rfjECJR9A5WWU1nQMyQ3RBiio9kgmQxcYYAekx23M2yLwYLdNQb5asb/ltzot9hy9uffamUlpRtXMOyP3N+LsRkB6zuHW4O5OVThTmYLidVkAUVbb15hnTyHhZarj70cj01S9BlpJ3JMqu69GIp9M5maW1az9RXH6KIj1c/TwufjZ4b0AmNtKU0NCvLCkakOc+maI0unVJcFEOTWoFMfrgkmxazgqAykPPrceBmiCcLeVTr8bhHI1JyOFvrdxDZ6N1AHnJGZiDfh6mIOUpEUZwHW+IzSlIGaWbE5JehfgVXB9rdakk83kZBbWxIkFlVLqyxCC1RkfdCvbucP5UipeGx0gzSvVsCzj+VJ5S01KzyeC4v6uly9f/DR9RWxfAPeaI/f2W417Ls/1XEP7eJszXJPYfnethyfzD24x5mdP/2J9Zwg+rPB7CZr6yW6rFwnodQnopbOErpV++hlCUgfxHI6Ghx2cAhZ9vCQnZHBIa/8CdloOhwf/HRnpVDXD+M7/9dePk+c5a1qOMcMvJVt13jn6tEy2O8k0i6LPkRfVT0uheC/MLEiP0W7T7ppv3AeyvPld0mg7Cl/zTXSD69NN+bt3/NwRk73f5k7CmzkX4p9k3wre3X/oAPw68fQQGS2hFbRjQR4HAb6fi9rqUt3Uz+ZfG3a63MrH+kp9pPv9yk+/RmbTsMz6huWzE694sN3PYyxZ2NxlshJpbshJSKzfsOZWMuyWZxyMnHraVCmZIJXFcO/qRyWU5DDzzD2n+vo3e24TyLUAyp/YU1wVDnTYJTF/MSJeAb+So2PWJqjJqap5H8M5OpYHb6Kah7ThOY3l8oInJ+ISmcSn/0Mxs49PcYtPQIpZNT0uH3RZam+6eTWrU3RftBIa7/z0VJntsd57sjcU09cxyx9AwqhOWKoPFbLGAL0XwHAYGfBqEpPyt2zo8k7Wc75RnKkxoGLBeL4vSgxCSd1FuovUV+kUlfMHB07T9cAIl+f7gg1JKCrLhpnZ8Bi/wwYv6S9S/YpcyISWoud4n+XwRerZIjcxZayNZoCV9bo9sfpr5VB5TVbASP7P+QYYfeJlyeVcQ6X3r1ZGC48uCXuHcTr5kx2q5GaLg1jbc4fS/IrBXPDhCZEayZViAF9yW3g5bhl08pG0EIqaHQccBMKH3vn+C15tLzPU57kIa4wkhilAITtHVCoLjhkAkmGHjDKU5/rNYAMMsgBGkV3NAO3BeTIWQMcDzg6B8+avm/7pVWkX4TgETtIflyR4x3D5F2WR6I6c+TX6pQizC/JMQB2WdIiDCcwOEY8fedgy2PgDArmQ2opqYwK5PTGQSD6TvjcB3/pbkfSjTpi0M9vqbXuw9CmOUp/ecmZFD4qdBfWol/22Zf0hZgUYrKeKSWC1CfZ73cUiPZSvf8cmJ/HqffHhFYrzMYQCYbug+gLag7B4tb9YDAAAA) format("woff2"); }
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: "Diagrama Sans", "Segoe UI", system-ui, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 600; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: "Diagrama Mono", Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="638" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">O mesmo roteiro, duas versões</text>
-  <rect x="20" y="66" width="480" height="506" rx="8" fill="none" stroke="#17665f" stroke-width="1.8" stroke-dasharray="7 5"/>
-  <text x="38" y="100" class="strong teal">Ambiente local · loopback</text>
-  <rect x="90" y="120" width="340" height="104" rx="7" fill="#173b4d"/>
-  <text x="260" y="152" class="label white" text-anchor="middle">Playwright</text>
-  <text x="260" y="182" class="white" text-anchor="middle">Perfil temporário</text>
-  <text x="260" y="209" class="white" text-anchor="middle">Sem service workers</text>
-  <path d="M260 224 V244 H140 V266" class="flow"/>
-  <path d="M260 244 H380 V266" class="flow"/>
-  <rect x="36" y="270" width="208" height="104" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.8"/>
-  <rect x="276" y="270" width="208" height="104" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.8"/>
-  <text x="140" y="301" class="strong" text-anchor="middle">Versão anterior</text>
-  <text x="140" y="331" class="muted" text-anchor="middle">Commit fixado</text>
-  <text x="140" y="359" class="muted" text-anchor="middle">Origem A</text>
-  <text x="380" y="301" class="strong" text-anchor="middle">Candidata</text>
-  <text x="380" y="331" class="muted" text-anchor="middle">Commit fixado</text>
-  <text x="380" y="359" class="muted" text-anchor="middle">Origem B</text>
-  <path d="M140 374 V396 H260 V416" class="flow"/>
-  <path d="M380 374 V396 H260" class="wire"/>
-  <rect x="90" y="420" width="340" height="104" rx="7" fill="white" stroke="#17665f" stroke-width="1.8"/>
-  <text x="260" y="452" class="label teal" text-anchor="middle">Dados fictícios</text>
-  <text x="260" y="482" text-anchor="middle">Banco dummy</text>
-  <text x="260" y="510" text-anchor="middle">Integrações .invalid</text>
-  <text x="260" y="554" text-anchor="middle">Só GET e HEAD; escrita → 405</text>
-  <path d="M29 596 L41 608 M41 596 L29 608" stroke="#b86a3c" stroke-width="2.2"/>
-  <text x="54" y="610" class="orange">Outras origens bloqueadas</text>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <rect x="24" y="24" width="912" height="246" rx="10" fill="none" stroke="#17665f" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="42" y="52" class="t teal">Ambiente local · loopback</text>
+  <rect x="52" y="104" width="220" height="112" rx="8" fill="#173b4d" stroke="#173b4d" stroke-width="1.6"/>
+  <text x="162.0" y="145" class="t w" text-anchor="middle">Playwright</text>
+  <text x="162.0" y="168" class="s w" text-anchor="middle">Perfil temporário</text>
+  <text x="162.0" y="189" class="s w" text-anchor="middle">Sem service workers</text>
+  <rect x="352" y="72" width="250" height="80" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="477.0" y="108" class="t" text-anchor="middle">Versão anterior</text>
+  <text x="477.0" y="130" class="s m" text-anchor="middle">Commit fixado · origem A</text>
+  <rect x="352" y="172" width="250" height="80" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="477.0" y="208" class="t" text-anchor="middle">Candidata</text>
+  <text x="477.0" y="230" class="s m" text-anchor="middle">Commit fixado · origem B</text>
+  <rect x="682" y="92" width="230" height="136" rx="8" fill="#edf4f2" stroke="#17665f" stroke-width="1.6"/>
+  <text x="797.0" y="134" class="t teal" text-anchor="middle">Dados fictícios</text>
+  <text x="797.0" y="158" class="s" text-anchor="middle">Banco dummy</text>
+  <text x="797.0" y="178" class="s" text-anchor="middle">Integrações .invalid</text>
+  <text x="797.0" y="200" class="s" text-anchor="middle">Só GET e HEAD; escrita → 405</text>
+  <path d="M272 160 H312 V112 H346" class="flow"/>
+  <path d="M312 160 V212 H346" class="flow"/>
+  <path d="M602 112 H642 V160 H676" class="flow"/>
+  <path d="M602 212 H642 V160" class="wire"/>
+  <path d="M162 216 V292" class="wire" stroke="#b86a3c" style="stroke:#b86a3c" stroke-dasharray="4 4"/>
+  <text x="176" y="304" class="clay">× Outras origens bloqueadas pelo roteamento</text>
 </svg>

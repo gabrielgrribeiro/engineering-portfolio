@@ -1,42 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="572" viewBox="0 0 520 572" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
   <title id="title">Alto contraste antes e depois da correção</title>
   <desc id="desc">O defeito já aparecia na versão anterior e na candidata. Antes, a imagem branca desaparecia sobre o fundo do sistema e não havia indicação da página ativa. Depois da correção CSS, há fundo escuro somente atrás da imagem e sublinhado no link ativo; as demais cores continuam seguindo o sistema. Ilustração genérica, sem reproduzir a interface original.</desc>
+  <style id="fontes-embutidas">
+    /* Fontes embutidas geradas por ferramentas/embutir_fontes.py. Diagrama Sans: subconjunto modificado da Mona Sans, Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), com Reserved Font Name "Mona". Diagrama Mono: subconjunto modificado da Cascadia Code, Copyright (c) 2019 - Present, Microsoft Corporation, com Reserved Font Name Cascadia Code. Ambas sob a SIL Open Font License 1.1; texto integral em ferramentas/fontes/. */
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,d09GMgABAAAAAA0gAA4AAAAAG3wAAAzGAAIG6QAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbjAIcKgZgP1NUQVRIAIFGCpZQkhwBNgIkA4EiC1YABCAFi2QHIBv3F7PBtMdBIL4tUvwfkrdC2Q3V90GyJCXE6MaINDHishHyPCSNReDBC56R/d9Q++jssPtP81xVFdFdvo64RQbrImGKSsoISWbhqd+P39m994l+McPFkmr6kch0kut0GjRR4fn6g/25u++JBxxw0kzAgZQnaRJ4BJFE9vXvEG7age8OmVBRxTOGamhIoFS/UObW7p3tdapamdq7Emy20zmFKoi+vSuAfw3nMs5ves9CEsFhmwDgH3SyXrtl6QhohDV4g0NgEB7k3b9cS7IVpm7nFSdPoMosG9rL7R+CcLaq/n9rr3Yh1PKWLU2BhQZ0FbKnxsx/H/ZPbog2kw0gTwCFa+rq0RKARLKtUmREva0xurrJmK8/ouJkMmxG/vJted/ZFglFpJh5ev/ufzQhIAYAylC5RL4aok4dISBUqxs9DRszhfS+cMs6UhbwHwTIbemmdfjAAKEM37G9hvIJn+rCgl76EdlAgAfsbOl8WfzvfvXNB9/jf54QNRQIVc2ICCEiCcvyxFQiplw+jwM8nkAgpgKJQCiVIUsm5VOh40QlCyK9rOCgdWxhK7u12u2gViKiHL4s2XIVKFKhSrWIpRzCJSJWDiufUUAVsopYpaxyDuEAkcUhChiiAogCoApABRBFQPsuC/Nb5YrkAAAFhlDKYPsIADYBFHxNfUnstOrtthtqg9GAYA4SIyj+fyVwqQaCE3AajKenBP17AvoN0D+RD23AgV1oKaWSAKZSAKFsYAIEICaOdYxWRon+TCpON+/nTruHSItGrw9bUs7utOL8oeLsNhIxPJFFie2AhAxX+sSCrw6uSL5u5pX/mnbRl8Lq1fXmrV/2jOBoGoIlwJF2r8+BtNUSDPlhWBTV/fIXE8SJiKZ9jH+JMrqqsHq95BRIIMm7GxgPnO+uT+22i64Fni7OT3VvLw+yF58t5FMGUnAuDz9QIhJCOY/PSdsb3e5+bVwLes/O/u7L8dGJ6gwPAmcV6e41upolDuAZP94IxU37zM1qum2lYboYu9EWphj7cSUmVPih84N+adosuI+dNiA0kauJvOkF0NepjqyWI/H3bBWRI5crlvIAJPJYGXwqU76AA7JkCASyGQlPqEDEU0io2pehnu1Clr9L+0TIkUopQ8zLGrmfgdDqres1hhd221zcVo98zoG+yweMPtofuTJMCnU3NY4+fMqIQVxX6fOu/ocg/RZkACAA3XofVD78hv8A5FLQhj6Wr9giwPoNm7eKIP96jJDKAlYm/reqaQVCIQcCQCEmDTmyrJOyVjjE+mcCtju7uL57fKGoROahx5576XMAdZuFrGbDPfb59fmN1199+cXn8T99YuO8uW4X+cRki9kqfJH4Y4ZsnJ4cRDOAKUA7mDPYF1gEDIAXAGSPxvE6k1ITBxOJTTTEopStO9A76uUfBTLTOUwmp2/fGCGCaet5EqAoQxjLZCFmXmxfwV9Pp1+xKBbyEnjMhLjn+XPWwGjhNhhdAzrQ2oSlR9HMONCxIbZ7ZtM6e3rYUbq6wO47d/A162gjblfu8PifpHBxd+y6C9n7YLR606XsBSsSNuwAHV3ewageBusgHoB+vpf3NE+cF5LFYPTOHbCb0+weAt1BTdjAB7wWZiEb8Oaj4HFuIR9w7cYTYE+z3SViu0hOBiLKGXVwRV3fkLrfhZ52V0IcshAd7c7nWWgwEujylgyXqdAlWlloRbdaY1cgqjE1k8R5ef6QliOP4ot6ZEvS/ZCGxBYIAXh0AwCPOIXl9Dq09Jw5NBrcMTSql00gese2hvsxDW4KgIaMK+GRWu6iLWoPCSOIriEQrsABbM0oL2eEjHO1K8qxXVvNPXrXLfAPgJh2Hb5P7a6EIzxv3VFariyDCbtH+jVFzEFgHgfeOFJbpsl1Wue2S7WjnK4UuKyqXamx8aLubNfJVgpn3qIx2hZEm5Z0bEQIXDwJIkJ5ZA+NUTJtR/MGRHoR4UcBKfsQrfPwln0QdBwgJ1qctH13UoxoDoxuqtKO7vVO8QIRfFx39ckIh4/35c5bl7MmXrZ9fef25qxdGzezSLrlAuy6lmpZuBHN3EzrPFSbSKDyvTfB7hswfHjxA7MguWFBBspn90Hu67/9mj3gd6Ww8YUhcUR44Geu9rYd20Lt7TtCoR3tLvpODQ1pE9jT+9nTmuTmPsFGXUqcqImmmqYeIzxaVXm0XOMekdZMlyTrgk1mLkh4ffDX0ByoTA5wkwOHKpsWJ2MCWwCUrtmUc8PIUe7FziGbbdOlzsFIHxRqh3gdhrBOPIMixe+GtQb7MFygCyKDMzJNZge+3j/cW/strB/4SdQRBWRv8G5wfJYl4tneh6DN+pJybBg5CsWzyeaW2WTq+lEjr2EO1WzwhHS1nSQlntGmNRrbyFkpsnZGSGsA51dgUOUkD248PGslRmE/s0wYF+CMCOsXCsOMFlVJprVUUpphVRUXaa2h+oAlpAGi5VMOYL9f/HcSZ4kILNqfq4ZfheWYLUe2OaQtLvIfppeJy35z4NEaqpFPdLnkk0dozLJAodw+hjqmr6oo15ZnE4qAu01fYxCv8I1TuIJFiou7gA9jsIGL/B2nRzi/kB1qoMfut3R9DR4knuj2iCe1a8z2dmNZJwv/RA0CzkZDtbbsINEhN9TnSFcoq2YB3OxRl6hyss2xoPUsbsSHYGpMpdfLUhalDA4bw+d84Njx8c4+JmqSuWigUam1NbFopBxT+rGKcU53xfjA9+dGygBbm/Bvxw9vH545QFWUaSqWFGUYVUUlamuLn7Q2aYDlN9LNqSVlElcgMkpG5OMSh6JIf69slekkMPMpAQUKnlO/fmiJhH6jvjt56dawq7e/CkfWUMD2G/U7Bcx8L62Fm1UnqZHaZH9zGiml3OJ7Z4jOV2utNEnzLqQbSkrJcapM4vz9aYbSUpLXhh7m6EmZxNmwVrC6XVGoKsy0Vmae58kaplZMcrnkk4Zqzcae4b5bjbnEoivJJrB6V8hQpi3N9mEBZ5sBWPg4I8IWjWHK23zgGKEcwEoki34qdvbOCItZm4spA4MqYiuK2JAexo/7Wn6GilvMP7N/jRaY+E5GkAXs1TWQ6+2AapuJMaiGBCfOQG6N3kFMVRfXiDfnp8yo+q1FQGD60nI9kSuV4Fll6oAvHC4tn5WdtL2Z9caevqzaPMzTAHaMV7iaTc1L6uD6saYx6tQFSSprPVjN9Ufa9GSFVWxXFv6dZa9KJQQeRoSdQygVQHQLNlYVz+YUzX4cNbifPwz42MKERGHSLSIx4W5BzeP1ioqoqLd1bp+ER/EJaYnJcRmZmf4DO3QKoP1Nn5ogjDcSni578Gi/a5YG/Cucwy/X8Qdc2xGu+T9dGJ9DvL6RM31BTVomGPnTH2M/V++NjT+IJ4r0rsvVlw7+e0Be0a1KwKwGXAAeeV7mp6bna9B5SxoKdAIQLeyZV82YubmSmh6dSDAfm9m3loUhG0HrR32ZAECPfs+I/vjoWGdB1/jJpceBYipIl+wPcIr+hkMv+1Saa9lHjzm+ePz3f584EADqvv3rET1rECpY+vMZ5gXgyed0AJ4dneus4a8uPRrwKADBT2iceSoR//tpqW7utaHdNPkF/aqsv0fpOmZKjlk6mFmmimZNo8fesgRjtKOuwof0XG269xixrHLSrYyM4YP+PhitjcbyzTiznYhhmD6JrhbBmGo908wokeY2JUT+iUeoT57neniruVsGtZpHjuDcvzGovowPaPJSWe4xZAXAEySYKPaEqdQ/ZoyRmFnN8THHINnLXI05w3xx3rBAYf5gYfpVXxYpbTuLVXaEJanu6IJUt7VlBYF4PWJC4Srm/flVnmyXiyhuUrJuDtPxdAqfLsJTFEr4kF3PxOvHutEe9dg5K0KZG6UkdCWdPGZtt5xbov2oQjEdBVUuD/RmjrKGvSFU1BuDd8wwLdHANXNuDs8IbMd2xiWdSxrSphTFCwnWtIUvTU6Z/x2udkx7NNKoK3eZfeiR2BMrzPuoPBKM8e1IZiQzHKy0vfGb2GW3nbE5m0QsZmT3zJY9w7gJEremrUsEFU+EIuyIBHr1BCjOsQw5pCWhqjGNRETxQoZVfQzJbe8e4eX6CBNvvnLDhhLQQQyVBKfK5xNoTUgsyTFQVk7urwMEgQKGdzTIEZeAE6HRGJSMHukg58MvBRhO+OPu3D84pWU0CTvSB6rtqAx3m+AajLyKsoAkP920ArX4iLqDiuUi0MgstK/o7EGgcsG4A+gPx6gRMxT54Y8y+lCF0S5MNHsV9KZuW+Jt8VKSP0f56kML2Zdnbwme6NseXw8y06HIOC8eMkmwmF3LYemRGx25CxRetWhLZP3gCw4vOj6MpQ9qopVwB5XXozy22d78FAAA) format("woff2"); }
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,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) format("woff2"); }
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: "Diagrama Sans", "Segoe UI", system-ui, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 600; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: "Diagrama Mono", Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="572" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">Alto contraste</text>
-  <text x="24" y="78" class="muted">Problema presente nas duas versões.</text>
-  <text x="24" y="128" class="label">Antes da correção</text>
-  <rect x="24" y="148" width="472" height="76" fill="white" stroke="#173b4d" stroke-width="2"/>
-  <rect x="44" y="167" width="78" height="38" fill="white" stroke="#d9e1e5" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <rect x="58" y="179" width="50" height="14" fill="white"/>
-  <text x="149" y="194">Consulta</text>
-  <text x="278" y="194">Operação</text>
-  <text x="24" y="262">A imagem branca some no fundo.</text>
-  <text x="24" y="292">O item ativo perde a indicação.</text>
-  <path d="M24 320 H496" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="24" y="364" class="label teal">Depois da correção</text>
-  <rect x="24" y="384" width="472" height="76" fill="white" stroke="#173b4d" stroke-width="2"/>
-  <rect x="44" y="403" width="78" height="38" fill="#173b4d"/>
-  <rect x="58" y="415" width="50" height="14" fill="white"/>
-  <text x="149" y="430">Consulta</text>
-  <text x="278" y="430" class="strong">Operação</text>
-  <path d="M278 436 H380" stroke="#173b4d" stroke-width="2"/>
-  <text x="24" y="498">Fundo escuro só atrás da imagem.</text>
-  <text x="24" y="528">Link ativo sublinhado; demais cores</text>
-  <text x="24" y="556">seguem o sistema.</text>
+  <rect x="0.75" y="0.75" width="958.5" height="358.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <path d="M120 52 H840" stroke="#d9e1e5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="120" cy="52" r="9" fill="#b86a3c"/>
+  <circle cx="480" cy="52" r="9" fill="#b86a3c"/>
+  <circle cx="840" cy="52" r="9" fill="#17665f"/>
+  <text x="120" y="88" class="t" text-anchor="middle">Versão anterior</text>
+  <text x="120" y="110" class="s clay" text-anchor="middle">problema presente</text>
+  <text x="480" y="88" class="t" text-anchor="middle">Candidata</text>
+  <text x="480" y="110" class="s clay" text-anchor="middle">mesmo comportamento</text>
+  <text x="840" y="88" class="t" text-anchor="middle">Com a correção</text>
+  <text x="840" y="110" class="s teal" text-anchor="middle">resolvido</text>
+  <text x="32" y="160" class="t clay">Antes da correção</text>
+  <rect x="32" y="176" width="432" height="64" rx="6" fill="#ffffff" stroke="#173b4d" stroke-width="2"/>
+  <rect x="52" y="192" width="64" height="32" rx="3" fill="none" stroke="#d9e1e5" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="146" y="214">Consulta</text>
+  <text x="246" y="214">Operação</text>
+  <text x="32" y="274" class="s">A imagem branca some no fundo.</text>
+  <text x="32" y="296" class="s">O item ativo perde a indicação.</text>
+  <text x="496" y="160" class="t teal">Depois da correção</text>
+  <rect x="496" y="176" width="432" height="64" rx="6" fill="#ffffff" stroke="#173b4d" stroke-width="2"/>
+  <rect x="516" y="192" width="64" height="32" rx="3" fill="#173b4d"/>
+  <rect x="532" y="204" width="32" height="8" fill="#ffffff"/>
+  <text x="610" y="214">Consulta</text>
+  <text x="710" y="214" class="t">Operação</text>
+  <path d="M710 220 H786" stroke="#173b4d" stroke-width="2"/>
+  <text x="496" y="274" class="s">Fundo escuro só atrás da imagem.</text>
+  <text x="496" y="296" class="s">Link ativo sublinhado; demais cores seguem o sistema.</text>
+  <text x="32" y="336" class="s m">Ilustração esquemática; rótulos genéricos.</text>
 </svg>

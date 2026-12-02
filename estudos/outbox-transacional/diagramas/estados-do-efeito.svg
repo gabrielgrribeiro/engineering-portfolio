@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="702" viewBox="0 0 520 702" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
   <title id="title">Estados do efeito externo</title>
   <desc id="desc">PENDING passa a EFFECT_UNKNOWN antes do envio. Enquanto o efeito está incerto, não há reenvio automático. Um marcador encontrado na leitura permite CONFIRMED; uma rejeição explícita leva a REJECTED. Se a reconciliação por leitura indicar ausência da anotação, o efeito pode retornar a PENDING em ciclo posterior. A leitura pode não refletir o estado real do sistema externo.</desc>
+  <style id="fontes-embutidas">
+    /* Fontes embutidas geradas por ferramentas/embutir_fontes.py. Diagrama Sans: subconjunto modificado da Mona Sans, Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), com Reserved Font Name "Mona". Diagrama Mono: subconjunto modificado da Cascadia Code, Copyright (c) 2019 - Present, Microsoft Corporation, com Reserved Font Name Cascadia Code. Ambas sob a SIL Open Font License 1.1; texto integral em ferramentas/fontes/. */
+    @font-face { font-family: "Diagrama Mono"; font-style: normal; font-weight: 600; src: url(data:font/woff2;base64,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) format("woff2"); }
+    @font-face { font-family: "Diagrama Sans"; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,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) format("woff2"); }
+  </style>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: "Diagrama Sans", "Segoe UI", system-ui, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 600; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: "Diagrama Mono", Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="702" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">Estados do efeito externo</text>
-  <rect x="120" y="70" width="280" height="58" rx="29" fill="white" stroke="#173b4d" stroke-width="1.8"/>
-  <text x="260" y="106" class="code strong" text-anchor="middle">PENDING</text>
-  <path d="M260 128 V184" class="flow"/>
-  <rect x="164" y="140" width="192" height="28" fill="#fcfbf8"/>
-  <text x="260" y="162" text-anchor="middle">Antes do envio</text>
-  <rect x="60" y="190" width="400" height="82" rx="7" fill="white" stroke="#b86a3c" stroke-width="2"/>
-  <text x="260" y="222" class="code strong orange" text-anchor="middle">EFFECT_UNKNOWN</text>
-  <text x="260" y="252" text-anchor="middle">Sem reenvio automático</text>
-  <path d="M260 272 V290 H42 V572" class="wire"/>
-  <path d="M42 344 H76" class="flow"/>
-  <rect x="82" y="304" width="414" height="82" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="337">Marcador encontrado na leitura</text>
-  <text x="102" y="368" class="code strong teal">CONFIRMED</text>
-  <path d="M42 448 H76" class="flow"/>
-  <rect x="82" y="408" width="414" height="82" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="441">Rejeição explícita</text>
-  <text x="102" y="472" class="code strong">REJECTED</text>
-  <path d="M42 572 H76" class="flow"/>
-  <rect x="82" y="512" width="414" height="112" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="544">Leitura indica ausência</text>
-  <text x="102" y="576" class="code strong">PENDING</text>
-  <text x="102" y="606" class="muted">Só em ciclo posterior</text>
-  <text x="24" y="660" class="muted">A leitura pode não refletir</text>
-  <text x="24" y="688" class="muted">o estado real do sistema externo.</text>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <rect x="28" y="106" width="180" height="64" rx="32" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="118.0" y="134" class="t code" text-anchor="middle">PENDING</text>
+  <text x="118.0" y="156" class="s m" text-anchor="middle">intenção registrada</text>
+  <rect x="330" y="106" width="240" height="64" rx="32" fill="#f8efe8" stroke="#b86a3c" stroke-width="1.6"/>
+  <text x="450.0" y="134" class="t code clay" text-anchor="middle">EFFECT_UNKNOWN</text>
+  <text x="450.0" y="156" class="s" text-anchor="middle">sem reenvio automático</text>
+  <rect x="704" y="30" width="228" height="64" rx="32" fill="#edf4f2" stroke="#17665f" stroke-width="1.6"/>
+  <text x="818.0" y="58" class="t code teal" text-anchor="middle">CONFIRMED</text>
+  <text x="818.0" y="80" class="s" text-anchor="middle">marcador lido</text>
+  <rect x="704" y="182" width="228" height="64" rx="32" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="818.0" y="210" class="t code" text-anchor="middle">REJECTED</text>
+  <text x="818.0" y="232" class="s m" text-anchor="middle">rejeição explícita</text>
+  <path d="M208 138 H324" class="flow"/>
+  <text x="269" y="126" class="s m" text-anchor="middle">antes do envio</text>
+  <path d="M570 126 L698 66" class="flow"/>
+  <path d="M570 150 L698 210" class="flow"/>
+  <path d="M450 172 C450 262, 118 262, 118 178" class="flow" stroke-dasharray="5 5"/>
+  <text x="284" y="278" class="s m" text-anchor="middle">leitura indica ausência: volta só em ciclo posterior</text>
+  <text x="28" y="312" class="s m">A leitura pode não refletir o estado real do sistema externo.</text>
 </svg>
