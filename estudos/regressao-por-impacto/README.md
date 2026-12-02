@@ -17,7 +17,10 @@ Além da suíte, a mudança foi conferida por conteúdo. Os arquivos movidos for
 Essas conferências cobrem os arquivos e artefatos escolhidos e a suíte integrada. Elas não provam que todo comportamento foi preservado, e as instalações nos servidores não foram verificadas.
 
 <p align="center">
-  <img width="520" src="diagramas/separacao-da-plataforma.svg" alt="Diagrama: antes, experimento-inicial/ continha src, sql, tests, manifests, instalação e release, e outros-experimentos/ dependiam desse layout. Depois da mudança, plataforma/ tem raiz própria e preserva imports, API v1, CLI, MCP, papéis SQL e a configuração anterior; experimentos/ passam a consumir a plataforma.">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/separacao-da-plataforma.svg">
+    <img width="100%" src="diagramas/separacao-da-plataforma.svg" alt="Diagrama: antes, experimento-inicial/ continha src, sql, tests, manifests, instalação e release, e outros-experimentos/ dependiam desse layout. Depois da mudança, plataforma/ tem raiz própria e preserva imports, API v1, CLI, MCP, papéis SQL e a configuração anterior; experimentos/ passam a consumir a plataforma.">
+  </picture>
   <br>
   <sub><i>Antes e depois, com nomes genéricos. Não reproduz a árvore real do repositório.</i></sub>
 </p>
@@ -38,7 +41,10 @@ evento que não é PR, ou merge com pais inesperados → desconhecido
 ```
 
 <p align="center">
-  <img width="520" src="diagramas/selecao-da-regressao.svg" alt="Diagrama: o diff confirmado do PR entra no seletor, que escolhe entre recorte específico (só os testes daquele recorte), transversal ou desconhecido (suíte integral e contratos) e sem impacto (plataforma fora, com gate explícito).">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/selecao-da-regressao.svg">
+    <img width="100%" src="diagramas/selecao-da-regressao.svg" alt="Diagrama: o diff confirmado do PR entra no seletor, que escolhe entre recorte específico (só os testes daquele recorte), transversal ou desconhecido (suíte integral e contratos) e sem impacto (plataforma fora, com gate explícito).">
+  </picture>
   <br>
   <sub><i>Do escopo à execução. Os nomes reais dos recortes foram omitidos.</i></sub>
 </p>

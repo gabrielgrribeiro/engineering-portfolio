@@ -1,47 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="638" viewBox="0 0 520 638" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
   <title id="title">O mesmo roteiro, duas versões</title>
   <desc id="desc">Em loopback, o Playwright usa um perfil temporário sem service workers para comparar dois commits fixados, em origens locais distintas. As duas versões usam dados fictícios, banco dummy e integrações .invalid. Apenas GET e HEAD são aceitos; outras origens são bloqueadas.</desc>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 700; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: 'DejaVu Sans Mono', Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="638" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">O mesmo roteiro, duas versões</text>
-  <rect x="20" y="66" width="480" height="506" rx="8" fill="none" stroke="#17665f" stroke-width="1.8" stroke-dasharray="7 5"/>
-  <text x="38" y="100" class="strong teal">Ambiente local · loopback</text>
-  <rect x="90" y="120" width="340" height="104" rx="7" fill="#173b4d"/>
-  <text x="260" y="152" class="label white" text-anchor="middle">Playwright</text>
-  <text x="260" y="182" class="white" text-anchor="middle">Perfil temporário</text>
-  <text x="260" y="209" class="white" text-anchor="middle">Sem service workers</text>
-  <path d="M260 224 V244 H140 V266" class="flow"/>
-  <path d="M260 244 H380 V266" class="flow"/>
-  <rect x="36" y="270" width="208" height="104" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.8"/>
-  <rect x="276" y="270" width="208" height="104" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.8"/>
-  <text x="140" y="301" class="strong" text-anchor="middle">Versão anterior</text>
-  <text x="140" y="331" class="muted" text-anchor="middle">Commit fixado</text>
-  <text x="140" y="359" class="muted" text-anchor="middle">Origem A</text>
-  <text x="380" y="301" class="strong" text-anchor="middle">Candidata</text>
-  <text x="380" y="331" class="muted" text-anchor="middle">Commit fixado</text>
-  <text x="380" y="359" class="muted" text-anchor="middle">Origem B</text>
-  <path d="M140 374 V396 H260 V416" class="flow"/>
-  <path d="M380 374 V396 H260" class="wire"/>
-  <rect x="90" y="420" width="340" height="104" rx="7" fill="white" stroke="#17665f" stroke-width="1.8"/>
-  <text x="260" y="452" class="label teal" text-anchor="middle">Dados fictícios</text>
-  <text x="260" y="482" text-anchor="middle">Banco dummy</text>
-  <text x="260" y="510" text-anchor="middle">Integrações .invalid</text>
-  <text x="260" y="554" text-anchor="middle">Só GET e HEAD; escrita → 405</text>
-  <path d="M29 596 L41 608 M41 596 L29 608" stroke="#b86a3c" stroke-width="2.2"/>
-  <text x="54" y="610" class="orange">Outras origens bloqueadas</text>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <rect x="24" y="24" width="912" height="246" rx="10" fill="none" stroke="#17665f" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="42" y="52" class="t teal">Ambiente local · loopback</text>
+  <rect x="52" y="104" width="220" height="112" rx="8" fill="#173b4d" stroke="#173b4d" stroke-width="1.6"/>
+  <text x="162.0" y="145" class="t w" text-anchor="middle">Playwright</text>
+  <text x="162.0" y="168" class="s w" text-anchor="middle">Perfil temporário</text>
+  <text x="162.0" y="189" class="s w" text-anchor="middle">Sem service workers</text>
+  <rect x="352" y="72" width="250" height="80" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="477.0" y="108" class="t" text-anchor="middle">Versão anterior</text>
+  <text x="477.0" y="130" class="s m" text-anchor="middle">Commit fixado · origem A</text>
+  <rect x="352" y="172" width="250" height="80" rx="8" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="477.0" y="208" class="t" text-anchor="middle">Candidata</text>
+  <text x="477.0" y="230" class="s m" text-anchor="middle">Commit fixado · origem B</text>
+  <rect x="682" y="92" width="230" height="136" rx="8" fill="#edf4f2" stroke="#17665f" stroke-width="1.6"/>
+  <text x="797.0" y="134" class="t teal" text-anchor="middle">Dados fictícios</text>
+  <text x="797.0" y="158" class="s" text-anchor="middle">Banco dummy</text>
+  <text x="797.0" y="178" class="s" text-anchor="middle">Integrações .invalid</text>
+  <text x="797.0" y="200" class="s" text-anchor="middle">Só GET e HEAD; escrita → 405</text>
+  <path d="M272 160 H312 V112 H346" class="flow"/>
+  <path d="M312 160 V212 H346" class="flow"/>
+  <path d="M602 112 H642 V160 H676" class="flow"/>
+  <path d="M602 212 H642 V160" class="wire"/>
+  <path d="M162 216 V292" class="wire" stroke="#b86a3c" style="stroke:#b86a3c" stroke-dasharray="4 4"/>
+  <text x="176" y="304" class="clay">× Outras origens bloqueadas pelo roteamento</text>
 </svg>

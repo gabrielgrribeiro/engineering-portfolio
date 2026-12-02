@@ -1,41 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="496" viewBox="0 0 520 496" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
   <title id="title">Suspensão do despacho após a primeira falha</title>
   <desc id="desc">Comparação conceitual da reprodução com transporte HTTP simulado e falha no envio. Sem gate, o worker segue tentando os demais candidatos. Com um gate persistente, o primeiro desfecho incerto ou rejeitado suspende o despacho e os demais candidatos não recebem tentativa. A retomada exige ação explícita e auditada.</desc>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 700; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: 'DejaVu Sans Mono', Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="496" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">Falha no envio, em simulação</text>
-  <text x="24" y="99" class="label">Sem gate</text>
-  <rect x="24" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="102" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="180" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="258" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="336" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="414" y="122" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <text x="24" y="209">O worker tenta os próximos candidatos.</text>
-  <path d="M24 242 H496" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="24" y="287" class="label teal">Com gate persistente</text>
-  <rect x="24" y="310" width="60" height="54" rx="5" fill="#b86a3c"/>
-  <rect x="102" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="180" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="258" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="336" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <rect x="414" y="310" width="60" height="54" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2.5" stroke-dasharray="6 4"/>
-  <text x="24" y="400">Primeiro desfecho incerto ou rejeitado:</text>
-  <text x="24" y="430" class="strong teal">despacho suspenso.</text>
-  <text x="24" y="472" class="muted">Retomada explícita e auditada.</text>
+  <rect x="0.75" y="0.75" width="958.5" height="248.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <text x="32" y="76" class="t">Sem gate</text>
+  <rect x="252" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="314" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="376" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="438" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="500" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="562" y="46" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <text x="650" y="66">O worker segue para os próximos</text>
+  <text x="650" y="88">candidatos: uma tentativa por vez.</text>
+  <path d="M32 126 H928" stroke="#d9e1e5" stroke-width="1.5"/>
+  <text x="32" y="176" class="t teal">Com gate persistente</text>
+  <rect x="252" y="146" width="48" height="48" rx="5" fill="#b86a3c"/>
+  <rect x="314" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="376" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="438" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="500" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="562" y="146" width="48" height="48" rx="5" fill="none" stroke="#d9e1e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="650" y="166">Primeiro desfecho incerto ou</text>
+  <text x="650" y="188">rejeitado: <tspan class="t teal">despacho suspenso.</tspan></text>
+  <text x="32" y="228" class="s m">Retomada explícita e auditada. Reprodução com transporte HTTP simulado.</text>
 </svg>

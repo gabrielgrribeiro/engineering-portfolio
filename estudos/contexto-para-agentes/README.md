@@ -15,7 +15,10 @@ A plataforma analítica interna tinha bases SQLite derivadas e duplicadas, sem e
 A arquitetura proposta é híbrida. O PostgreSQL passa a ser o sistema de registro do que é compartilhado e revisado: proveniência das cargas, espelho do catálogo por snapshot e decisões humanas *append-only*, com tipos, chaves estrangeiras e `CHECK` declarados. O acervo original não migra. Os arquivos ficam identificados por hash, e o índice de busca existente vira um índice derivado, acessado só para leitura. Mover a busca para o PostgreSQL ficou condicionado a uma medição: o recall sobre um conjunto-ouro de decisões humanas precisa igualar ou superar o atual.
 
 <p align="center">
-  <img width="520" src="diagramas/camadas-do-servico.svg" alt="Diagrama de camadas: fontes (originais com hash), núcleo com PostgreSQL (regras determinísticas), API (contrato versionado), adaptador MCP (sem regra, sem SQL) e agente (fatos separados de interpretação).">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/camadas-do-servico.svg">
+    <img width="100%" src="diagramas/camadas-do-servico.svg" alt="Diagrama de camadas: fontes (originais com hash), núcleo com PostgreSQL (regras determinísticas), API (contrato versionado), adaptador MCP (sem regra, sem SQL) e agente (fatos separados de interpretação).">
+  </picture>
   <br>
   <sub><i>Camadas conceituais, reconstruídas a partir das decisões registradas. Não representa a implantação física.</i></sub>
 </p>
@@ -45,7 +48,10 @@ Esse último ponto exige cuidado. Um consumidor determinístico consegue impleme
 Um registro versionado descreve cada capacidade: identidade, classe, contrato, superfícies, autorizações exigidas e marcos com evidências datadas. Cada evidência aponta para um arquivo e um commit e carrega um trecho literal desse arquivo, que um teste automatizado confere. O trecho serve à verificação e não é exposto. O registro guarda só o que não pode ser derivado de outra fonte.
 
 <p align="center">
-  <img width="520" src="diagramas/disponibilidade-para-consumo.svg" alt="Diagrama: três camadas, que são o estado registrado (o que o repositório declara), a evidência histórica (marcos datados, com origem) e a execução efetiva (o serviço não observa). A disponibilidade para consumo é calculada a cada consulta: disponível (todas as condições cumpridas), indisponível (impeditivo comprovado) ou indeterminada (falta evidência ou a fonte está ilegível).">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/disponibilidade-para-consumo.svg">
+    <img width="100%" src="diagramas/disponibilidade-para-consumo.svg" alt="Diagrama: três camadas, que são o estado registrado (o que o repositório declara), a evidência histórica (marcos datados, com origem) e a execução efetiva (o serviço não observa). A disponibilidade para consumo é calculada a cada consulta: disponível (todas as condições cumpridas), indisponível (impeditivo comprovado) ou indeterminada (falta evidência ou a fonte está ilegível).">
+  </picture>
   <br>
   <sub><i>“Disponível” não significa “em execução”, e “indeterminada” nunca libera o consumo.</i></sub>
 </p>

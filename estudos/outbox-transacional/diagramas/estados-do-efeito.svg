@@ -1,46 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="702" viewBox="0 0 520 702" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
   <title id="title">Estados do efeito externo</title>
   <desc id="desc">PENDING passa a EFFECT_UNKNOWN antes do envio. Enquanto o efeito está incerto, não há reenvio automático. Um marcador encontrado na leitura permite CONFIRMED; uma rejeição explícita leva a REJECTED. Se a reconciliação por leitura indicar ausência da anotação, o efeito pode retornar a PENDING em ciclo posterior. A leitura pode não refletir o estado real do sistema externo.</desc>
   <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 7 4 L 0 8" fill="none" stroke="#173b4d" stroke-width="1.8"/></marker>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#173b4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#17665f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
   </defs>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #173b4d; }
-    .heading { font-size: 26px; font-weight: 700; }
-    .label { font-size: 24px; font-weight: 700; }
-    .strong { font-weight: 700; }
-    .muted { fill: #536576; }
+    text { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #173b4d; }
+    .t { font-size: 19px; font-weight: 700; }
+    .s { font-size: 15px; }
+    .m { fill: #526570; }
+    .w { fill: #ffffff; }
     .teal { fill: #17665f; }
-    .orange { fill: #9b5129; }
-    .white { fill: white; }
-    .code { font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 22px; }
-    .flow { fill: none; stroke: #173b4d; stroke-width: 2; marker-end: url(#arrow); }
-    .wire { fill: none; stroke: #173b4d; stroke-width: 2; }
+    .clay { fill: #9b5129; }
+    .code { font-family: 'DejaVu Sans Mono', Consolas, Menlo, monospace; font-size: 16px; }
+    .flow { fill: none; stroke: #173b4d; stroke-width: 1.8; marker-end: url(#arrow); }
+    .flow-teal { fill: none; stroke: #17665f; stroke-width: 1.8; marker-end: url(#arrow-teal); }
+    .wire { fill: none; stroke: #173b4d; stroke-width: 1.8; }
   </style>
-  <rect width="520" height="702" fill="#fcfbf8"/>
-  <text x="24" y="42" class="heading">Estados do efeito externo</text>
-  <rect x="120" y="70" width="280" height="58" rx="29" fill="white" stroke="#173b4d" stroke-width="1.8"/>
-  <text x="260" y="106" class="code strong" text-anchor="middle">PENDING</text>
-  <path d="M260 128 V184" class="flow"/>
-  <rect x="164" y="140" width="192" height="28" fill="#fcfbf8"/>
-  <text x="260" y="162" text-anchor="middle">Antes do envio</text>
-  <rect x="60" y="190" width="400" height="82" rx="7" fill="white" stroke="#b86a3c" stroke-width="2"/>
-  <text x="260" y="222" class="code strong orange" text-anchor="middle">EFFECT_UNKNOWN</text>
-  <text x="260" y="252" text-anchor="middle">Sem reenvio automático</text>
-  <path d="M260 272 V290 H42 V572" class="wire"/>
-  <path d="M42 344 H76" class="flow"/>
-  <rect x="82" y="304" width="414" height="82" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="337">Marcador encontrado na leitura</text>
-  <text x="102" y="368" class="code strong teal">CONFIRMED</text>
-  <path d="M42 448 H76" class="flow"/>
-  <rect x="82" y="408" width="414" height="82" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="441">Rejeição explícita</text>
-  <text x="102" y="472" class="code strong">REJECTED</text>
-  <path d="M42 572 H76" class="flow"/>
-  <rect x="82" y="512" width="414" height="112" rx="7" fill="white" stroke="#d9e1e5" stroke-width="1.5"/>
-  <text x="102" y="544">Leitura indica ausência</text>
-  <text x="102" y="576" class="code strong">PENDING</text>
-  <text x="102" y="606" class="muted">Só em ciclo posterior</text>
-  <text x="24" y="660" class="muted">A leitura pode não refletir</text>
-  <text x="24" y="688" class="muted">o estado real do sistema externo.</text>
+  <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="12" fill="#fcfbf8" stroke="#d9e1e5" stroke-width="1.5"/>
+  <rect x="28" y="106" width="180" height="64" rx="32" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="118.0" y="134" class="t code" text-anchor="middle">PENDING</text>
+  <text x="118.0" y="156" class="s m" text-anchor="middle">intenção registrada</text>
+  <rect x="330" y="106" width="240" height="64" rx="32" fill="#f8efe8" stroke="#b86a3c" stroke-width="1.6"/>
+  <text x="450.0" y="134" class="t code clay" text-anchor="middle">EFFECT_UNKNOWN</text>
+  <text x="450.0" y="156" class="s" text-anchor="middle">sem reenvio automático</text>
+  <rect x="704" y="30" width="228" height="64" rx="32" fill="#edf4f2" stroke="#17665f" stroke-width="1.6"/>
+  <text x="818.0" y="58" class="t code teal" text-anchor="middle">CONFIRMED</text>
+  <text x="818.0" y="80" class="s" text-anchor="middle">marcador lido</text>
+  <rect x="704" y="182" width="228" height="64" rx="32" fill="#ffffff" stroke="#d9e1e5" stroke-width="1.6"/>
+  <text x="818.0" y="210" class="t code" text-anchor="middle">REJECTED</text>
+  <text x="818.0" y="232" class="s m" text-anchor="middle">rejeição explícita</text>
+  <path d="M208 138 H324" class="flow"/>
+  <text x="269" y="126" class="s m" text-anchor="middle">antes do envio</text>
+  <path d="M570 126 L698 66" class="flow"/>
+  <path d="M570 150 L698 210" class="flow"/>
+  <path d="M450 172 C450 262, 118 262, 118 178" class="flow" stroke-dasharray="5 5"/>
+  <text x="284" y="278" class="s m" text-anchor="middle">leitura indica ausência: volta só em ciclo posterior</text>
+  <text x="28" y="312" class="s m">A leitura pode não refletir o estado real do sistema externo.</text>
 </svg>

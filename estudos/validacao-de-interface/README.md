@@ -15,7 +15,10 @@ O objetivo era comparar a versão anterior com a nova de forma reproduzível, se
 O pull request incluiu um harness local que renderiza os templates de cada checkout com fixtures fictícias. Uma asserção na inicialização exige o banco *dummy* do Django, as integrações apontam para um domínio `.invalid` e qualquer método diferente de GET ou HEAD é rejeitado antes de chegar à view. O navegador de teste usava um perfil temporário, sem service workers, e o roteamento só deixava passar as duas origens locais. Dentro desses limites, um teste malfeito produz uma captura errada, não um registro gravado.
 
 <p align="center">
-  <img width="520" src="diagramas/ambiente-isolado.svg" alt="Diagrama: dentro de um ambiente loopback isolado, o Playwright, com perfil temporário, acessa a versão anterior (commit fixado, origem A) e a versão candidata (commit fixado, origem B). As duas usam dados fictícios: banco dummy, integrações .invalid e escrita respondida com 405. Qualquer outra origem é bloqueada pelo roteamento.">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/ambiente-isolado.svg">
+    <img width="100%" src="diagramas/ambiente-isolado.svg" alt="Diagrama: dentro de um ambiente loopback isolado, o Playwright, com perfil temporário, acessa a versão anterior (commit fixado, origem A) e a versão candidata (commit fixado, origem B). As duas usam dados fictícios: banco dummy, integrações .invalid e escrita respondida com 405. Qualquer outra origem é bloqueada pelo roteamento.">
+  </picture>
   <br>
   <sub><i>Isolamento do preview. Diagrama reconstruído; não representa a arquitetura da aplicação.</i></sub>
 </p>
@@ -33,7 +36,10 @@ No modo de alto contraste do sistema operacional (`forced-colors: active`), o na
 O mesmo comportamento aparecia na versão anterior. Não era regressão da refatoração: era um defeito antigo, que só foi notado porque o roteiro passou a cobrir esse modo.
 
 <p align="center">
-  <img width="520" src="diagramas/alto-contraste.svg" alt="Ilustração: o problema já estava presente na versão anterior, a candidata tinha o mesmo comportamento e a correção o resolveu. Antes: a marca branca some sobre o fundo do sistema e o item ativo fica sem destaque. Depois: fundo escuro só atrás da imagem e item ativo sublinhado; o resto segue as cores do sistema.">
+  <picture>
+    <source media="(max-width: 700px)" srcset="diagramas/estreito/alto-contraste.svg">
+    <img width="100%" src="diagramas/alto-contraste.svg" alt="Ilustração: o problema já estava presente na versão anterior, a candidata tinha o mesmo comportamento e a correção o resolveu. Antes: a marca branca some sobre o fundo do sistema e o item ativo fica sem destaque. Depois: fundo escuro só atrás da imagem e item ativo sublinhado; o resto segue as cores do sistema.">
+  </picture>
   <br>
   <sub><i>Ilustração esquemática reconstruída. Rótulos genéricos; não é captura da aplicação.</i></sub>
 </p>
